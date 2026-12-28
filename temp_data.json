@@ -1,0 +1,30 @@
+{
+  "groups": [1, 2],
+  "courses": [
+    {
+      "name": "Search Algorithms",
+      "theory": {"hours": 2, "teacher": "Dr. Basel"},
+      "lab": {"hours": 2, "teacher": "Eng. Reem"}
+    },
+    {
+      "name": "Neural Networks",
+      "theory": {"hours": 2, "teacher": "Dr. Khaled"},
+      "lab": {"hours": 2, "teacher": "Eng. Omar"}
+    },
+    {
+      "name": "Compilers",
+      "theory": {"hours": 3, "teacher": "Dr. Basel"},
+      "lab": {"hours": 2, "teacher": "Eng. Omar"}
+    }
+  ],
+  "teachers": [
+    {"name": "Dr. Basel", "days": ["Sunday", "Tuesday"], "start": "08:30", "end": "14:30"},
+    {"name": "Dr. Khaled", "days": ["Monday"], "start": "08:30", "end": "12:30"},
+    {"name": "Eng. Reem", "days": ["Sunday", "Tuesday"], "start": "10:30", "end": "17:30"},
+    {"name": "Eng. Omar", "days": ["Monday", "Wednesday"], "start": "08:30", "end": "17:30"}
+  ],
+  "rooms": [
+    {"name": "Hall 1", "type": "theory"},
+    {"name": "Lab 1", "type": "lab"}
+  ]
+}
