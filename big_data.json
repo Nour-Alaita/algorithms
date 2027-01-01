@@ -1,0 +1,620 @@
+{
+  "courses": [
+    {
+      "name": "Compilers",
+      "year": 4,
+      "department": "SE",
+      "theory": {"hours": 2, "teachers": ["Dr. Basem Kusaiba"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Roaa Al-Ass"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Economics and Management", "year": 4, "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. Nawras Watfa", "A. Sabreen Wannous"]},
+      "groups": []},
+    {
+      "name": "Databases 2",
+      "year": 4,
+      "department": "SE",
+      "theory": {"hours": 2, "teachers": ["Dr. Muhyiddin Murad"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Mohammad Saeed Nahlawi"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Software Engineering 1",
+      "year": 4,
+      "department": "SE",
+      "theory": {"hours": 2, "teachers": ["Dr. Saeed Abu Tarab"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Ahmad Mariwed"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Operating Systems 1",
+      "year": 4,
+      "department": "SE",
+      "theory": {"hours": 2, "teachers": ["Dr. Muthanna Khodr"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Yusra Al-Madani"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Search Algorithms",
+      "year": 4,
+      "department": "SE",
+      "theory": {"hours": 2, "teachers": ["Dr. Basel Al-Khatib", "Dr. Khaled Omar"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Zeina Al-Dalal"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Search Algorithms",
+      "year": 4,
+      "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. Basel Al-Khatib", "Dr. Khaled Omar"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Ahmad Shehadeh"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Compilers",
+      "year": 4,
+      "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. Ammar Al-Nahhas"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Mohammad Mamo"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Neural Networks",
+      "year": 4,
+      "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. George Karraz"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Riham Shaaban"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Operating Systems 1",
+      "year": 4,
+      "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. Muthanna Khodr"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Yousef Al-Rifai"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Software Engineering 1",
+      "year": 4,
+      "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. Saeed Abu Tarab"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Heba Hanoun"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Search Algorithms",
+      "year": 4,
+      "department": "NET",
+      "theory": {"hours": 2, "teachers": ["Dr. Basel Al-Khatib", "Dr. Khaled Omar"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Khaled Akhtaby"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Operating Systems 1",
+      "year": 4,
+      "department": "NET",
+      "theory": {"hours": 2, "teachers": ["Dr. Muthanna Khodr"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Yusra Al-Madani"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Network Application Programming",
+      "year": 4,
+      "department": "NET",
+      "theory": {"hours": 2, "teachers": ["Dr. Ghassan Shaddoud"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Mohsen Ahmad"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Software Engineering 1",
+      "year": 4,
+      "department": "NET",
+      "theory": {"hours": 2, "teachers": ["Dr. Saeed Abu Tarab"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Maher Sarem"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Internet Applications",
+      "year": 5,
+      "department": "SE",
+      "theory": {"hours": 2, "teachers": ["Dr. Firas Daif"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Hutheifa Aqil"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Advanced Databases",
+      "year": 5,
+      "department": "SE",
+      "theory": {"hours": 2, "teachers": ["Dr. Abi Sandouk"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Rawan Al-Masri"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Information Systems Security",
+      "year": 5,
+      "department": "SE",
+      "theory": {"hours": 2, "teachers": ["Dr. Ghassan Shaddoud"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Safaa Kiwan"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Software Engineering 3",
+      "year": 5,
+      "department": "SE",
+      "theory": {"hours": 2, "teachers": ["Dr. Basem Kusaiba"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Khaldoun Matar"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Robotics",
+      "year": 5,
+      "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. Fatima Khodr"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Alaa Al-Zeibak"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Natural Language Processing",
+      "year": 5,
+      "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. Nada Ghneim"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Zeina Al-Dalal"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Computer Vision",
+      "year": 5,
+      "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. Medhat Al-Sous"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Khaled Tafiliyeh"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Information Systems Security",
+      "year": 5,
+      "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. Ghassan Shaddoud"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Abdul Hadi Osami"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Network Design",
+      "year": 5,
+      "department": "NET",
+      "theory": {"hours": 2, "teachers": ["Dr. Ali Hammad"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Hala Marei"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Network Management",
+      "year": 5,
+      "department": "NET",
+      "theory": {"hours": 2, "teachers": ["Dr. Sira Astour"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Omar Al-Zarei"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Distributed Systems",
+      "year": 5,
+      "department": "NET",
+      "theory": {"hours": 2, "teachers": ["Dr. Mayyad Jaber"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Mohammad Marei"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Information Systems Security",
+      "year": 5,
+      "department": "NET",
+      "theory": {"hours": 2, "teachers": ["Dr. Ghassan Shaddoud"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Khodr Hajji"]},
+      "groups": [1, 2]
+    }
+  ],
+  "teachers": [
+    {
+      "name": "Dr. Basem Kusaiba",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Nawras Watfa",
+      "availability": [
+        {"day": "Sunday", "start": "11:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "11:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "A. Sabreen Wannous",
+      "availability": [
+        {"day": "Sunday", "start": "11:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "11:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Roaa Al-Ass",
+      "availability": [
+        {"day": "Monday", "start": "08:30", "end": "16:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Muhyiddin Murad",
+      "availability": [
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"},
+        {"day": "Thursday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Mohammad Saeed Nahlawi",
+      "availability": [
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"},
+        {"day": "Sunday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Saeed Abu Tarab",
+      "availability": [
+        {"day": "Thursday", "start": "08:30", "end": "16:30"},
+        {"day": "Monday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Ahmad Mariwed",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Muthanna Khodr",
+      "availability": [
+        {"day": "Monday", "start": "08:30", "end": "16:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Yusra Al-Madani",
+      "availability": [
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"},
+        {"day": "Thursday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Basel Al-Khatib",
+      "availability": [
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"},
+        {"day": "Sunday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Khaled Omar",
+      "availability": [
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"},
+        {"day": "Sunday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Zeina Al-Dalal",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Ahmad Shehadeh",
+      "availability": [
+        {"day": "Monday", "start": "08:30", "end": "16:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Ammar Al-Nahhas",
+      "availability": [
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"},
+        {"day": "Thursday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Mohammad Mamo",
+      "availability": [
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"},
+        {"day": "Sunday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. George Karraz",
+      "availability": [
+        {"day": "Thursday", "start": "08:30", "end": "16:30"},
+        {"day": "Monday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Riham Shaaban",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Yousef Al-Rifai",
+      "availability": [
+        {"day": "Monday", "start": "08:30", "end": "16:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Heba Hanoun",
+      "availability": [
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"},
+        {"day": "Thursday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Khaled Akhtaby",
+      "availability": [
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"},
+        {"day": "Sunday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Ghassan Shaddoud",
+      "availability": [
+        {"day": "Thursday", "start": "08:30", "end": "16:30"},
+        {"day": "Monday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Mohsen Ahmad",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Maher Sarem",
+      "availability": [
+        {"day": "Monday", "start": "08:30", "end": "16:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Firas Daif",
+      "availability": [
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"},
+        {"day": "Thursday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Hutheifa Aqil",
+      "availability": [
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"},
+        {"day": "Sunday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Abi Sandouk",
+      "availability": [
+        {"day": "Thursday", "start": "08:30", "end": "16:30"},
+        {"day": "Monday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Rawan Al-Masri",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Safaa Kiwan",
+      "availability": [
+        {"day": "Monday", "start": "08:30", "end": "16:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Khaldoun Matar",
+      "availability": [
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"},
+        {"day": "Thursday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Fatima Khodr",
+      "availability": [
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"},
+        {"day": "Sunday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Alaa Al-Zeibak",
+      "availability": [
+        {"day": "Thursday", "start": "08:30", "end": "16:30"},
+        {"day": "Monday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Nada Ghneim",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Medhat Al-Sous",
+      "availability": [
+        {"day": "Monday", "start": "08:30", "end": "16:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Khaled Tafiliyeh",
+      "availability": [
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"},
+        {"day": "Thursday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Abdul Hadi Osami",
+      "availability": [
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"},
+        {"day": "Sunday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Ali Hammad",
+      "availability": [
+        {"day": "Thursday", "start": "08:30", "end": "16:30"},
+        {"day": "Monday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Hala Marei",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Sira Astour",
+      "availability": [
+        {"day": "Monday", "start": "08:30", "end": "16:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Omar Al-Zarei",
+      "availability": [
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"},
+        {"day": "Thursday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Dr. Mayyad Jaber",
+      "availability": [
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"},
+        {"day": "Sunday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Mohammad Marei",
+      "availability": [
+        {"day": "Thursday", "start": "08:30", "end": "16:30"},
+        {"day": "Monday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Khodr Hajji",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"}
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Hall 1",
+      "type": "theory",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "16:30"},
+        {"day": "Monday", "start": "08:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"},
+        {"day": "Thursday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Hall 4",
+      "type": "theory",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "16:30"},
+        {"day": "Monday", "start": "08:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"},
+        {"day": "Thursday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Hall 5",
+      "type": "theory",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "16:30"},
+        {"day": "Monday", "start": "08:30", "end": "16:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "16:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "16:30"},
+        {"day": "Thursday", "start": "08:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Lab 1A",
+      "type": "lab",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "17:30"},
+        {"day": "Monday", "start": "08:30", "end": "17:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "17:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "17:30"},
+        {"day": "Thursday", "start": "08:30", "end": "17:30"}
+      ]
+    },
+    {
+      "name": "Lab 1G",
+      "type": "lab",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "17:30"},
+        {"day": "Monday", "start": "08:30", "end": "17:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "17:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "17:30"},
+        {"day": "Thursday", "start": "08:30", "end": "17:30"}
+      ]
+    },
+    {
+      "name": "Lab 2A",
+      "type": "lab",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "17:30"},
+        {"day": "Monday", "start": "08:30", "end": "17:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "17:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "17:30"},
+        {"day": "Thursday", "start": "08:30", "end": "17:30"}
+      ]
+    },
+    {
+      "name": "Lab 2G",
+      "type": "lab",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "17:30"},
+        {"day": "Monday", "start": "08:30", "end": "17:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "17:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "17:30"},
+        {"day": "Thursday", "start": "08:30", "end": "17:30"}
+      ]
+    },
+    {
+      "name": "Lab 7",
+      "type": "lab",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "17:30"},
+        {"day": "Monday", "start": "08:30", "end": "17:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "17:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "17:30"},
+        {"day": "Thursday", "start": "08:30", "end": "17:30"}
+      ]
+    },
+    {
+      "name": "Lab 8",
+      "type": "lab",
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "17:30"},
+        {"day": "Monday", "start": "08:30", "end": "17:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "17:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "17:30"},
+        {"day": "Thursday", "start": "08:30", "end": "17:30"}
+      ]
+    }
+  ]
+}

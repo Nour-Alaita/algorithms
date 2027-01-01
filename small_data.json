@@ -1,0 +1,109 @@
+{
+  "courses": [
+    {
+      "name": "Search Algorithms",
+      "year": 4,
+      "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. Basel Al-Khatib", "Dr. Khaled Omar"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Ahmad Shehadeh"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Compilers",
+      "year": 4,
+      "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. Ammar Al-Nahhas"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Mohammad Mamo"]},
+      "groups": [1, 2]
+    },
+    {
+      "name": "Neural Networks",
+      "year": 4,
+      "department": "AI",
+      "theory": {"hours": 2, "teachers": ["Dr. George Karraz"]},
+      "lab": {"hours": 2, "teachers": ["Eng. Riham Shaaban"]},
+      "groups": [1, 2]
+    }
+  ],
+  "teachers": [
+    {
+      "name": "Dr. Basel Al-Khatib", 
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "12:30"},
+        {"day": "Tuesday", "start": "10:30", "end": "14:30"}
+      ]
+    },
+    {
+      "name": "Dr. Khaled Omar", 
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "12:30"},
+        {"day": "Monday", "start": "08:30", "end": "12:30"}
+      ]
+    },
+    {
+      "name": "Dr. Ammar Al-Nahhas", 
+      "availability": [
+        {"day": "Monday", "start": "10:30", "end": "14:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "12:30"}
+      ]
+    },
+    {
+      "name": "Dr. George Karraz", 
+      "availability": [
+        {"day": "Tuesday", "start": "08:30", "end": "12:30"},
+        {"day": "Thursday", "start": "08:30", "end": "12:30"}
+      ]
+    },
+    {
+      "name": "Eng. Ahmad Shehadeh", 
+      "availability": [
+        {"day": "Monday", "start": "08:30", "end": "14:30"},
+        {"day": "Wednesday", "start": "10:30", "end": "16:30"}
+      ]
+    },
+    {
+      "name": "Eng. Mohammad Mamo", 
+      "availability": [
+        {"day": "Monday", "start": "11:30", "end": "12:30"},
+        {"day": "Thursday", "start": "08:15", "end": "14:00"}
+      ]
+    },
+    {
+      "name": "Eng. Riham Shaaban", 
+      "availability": [
+        {"day": "Tuesday", "start": "12:30", "end": "17:30"},
+        {"day": "Wednesday", "start": "12:30", "end": "17:30"}
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Hall 1", "type": "theory", 
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "14:30"},
+        {"day": "Monday", "start": "08:30", "end": "14:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "14:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "14:30"},
+        {"day": "Thursday", "start": "08:30", "end": "14:30"}
+      ]
+    },
+    {
+      "name": "Lab 1G", "type": "lab", 
+      "availability": [
+        {"day": "Sunday", "start": "08:30", "end": "17:30"},
+        {"day": "Monday", "start": "08:30", "end": "17:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "17:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "17:30"},
+        {"day": "Thursday", "start": "08:30", "end": "17:30"}
+      ]
+    },
+    {
+      "name": "Lab 2G", "type": "lab", 
+      "availability": [
+        {"day": "Sunday", "start": "10:30", "end": "17:30"},
+        {"day": "Tuesday", "start": "08:30", "end": "17:30"},
+        {"day": "Wednesday", "start": "08:30", "end": "17:30"}
+      ]
+    }
+  ]
+}
