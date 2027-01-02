@@ -1,72 +1,47 @@
 """The six hard constraints, plus the timetable rules (working hours, length):
-is this session allowed at this time and place?
+is this move allowed?
 
-TEMPORARY FORMAT (until Ammar's data and Nour's schedule are ready)
+Uses the same format as data.py and state.py:
 
-session = {
-    "course": "AI", "kind": "theory" or "lab",
-    "cohort": "Y4-AI",      # depends on the TA's answer about "الدفعة"
-    "group": None or 1,     # None = lecture for the whole cohort
-    "instructor": "Dr. Sami", "room": "Hall 1",
-    "day": "Sun", "start": 8.5, "duration": 2,   # 8.5 means 8:30
-}
-placed = list of sessions already in the schedule
-data = {
-    "instructors": {"Dr. Sami": [("Sun", 8.5, 14.5)]},    # (day, from, to)
-    "rooms": {"Hall 1": {"type": "theory", "available": [("Sun", 8.5, 16.5)]}},
-}
+move = {"session": session, "day": "Sunday", "start": 0, "room": room}
+    start is a slot number: 0 = 8:30, 1 = 9:30 ...
+    session comes from data.build_sessions, room comes from data["rooms"]
+placed = state["scheduled"], the moves already in the schedule
+data   = what data.load_data() returns
+
+How the search uses it:
+    is_allowed = make_is_allowed(data)
+    for move in possible_moves(state, session, data["rooms"], is_allowed): ...
 """
 
-
-# ---------- Timetable rules from the project file ----------
-
-WORK_DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu"]
-DAY_START = 8.5     # 8:30
-DAY_END = 17.5      # 5:30 PM
-ALLOWED_DURATIONS = [2, 3]
+from state import DAYS, SLOTS_PER_DAY
 
 
-# ---------- Helpers: when the real format arrives, change mostly these ----------
-
-def get_day(session):
-    return session["day"]
+ALLOWED_HOURS = [2, 3]
 
 
-def get_start(session):
-    return session["start"]
+# ---------- Helpers ----------
+
+def get_end(move):
+    return move["start"] + move["session"]["hours"]
 
 
-def get_duration(session):
-    return session["duration"]
+def time_to_slot(time):
+    """"08:30" -> 0, "10:30" -> 2, "08:15" -> -0.25 (opposite of slot_to_time)."""
+    hours, minutes = time.split(":")
+    return int(hours) + int(minutes) / 60 - 8.5
 
 
-def get_end(session):
-    return get_start(session) + get_duration(session)
-
-
-def get_instructor(session):
-    return session["instructor"]
-
-
-def get_room(session):
-    return session["room"]
-
-
-def instructor_times(session, data):
-    return data["instructors"][get_instructor(session)]
-
-
-def room_times(session, data):
-    return data["rooms"][get_room(session)]["available"]
-
-
-def room_type(session, data):
-    return data["rooms"][get_room(session)]["type"]
+def teacher_times(name, data):
+    for teacher in data["teachers"]:
+        if teacher["name"] == name:
+            return teacher["availability"]
+    raise ValueError(f"Unknown teacher {name}")
 
 
 def share_students(a, b):
-    """Same cohort, and either one is a lecture or both are the same group."""
-    if a["cohort"] != b["cohort"]:
+    """Same year and department, and either one is a lecture or both are the same group."""
+    if a["year"] != b["year"] or a["department"] != b["department"]:
         return False
     if a["group"] is None or b["group"] is None:
         return True
@@ -77,105 +52,113 @@ def share_students(a, b):
 
 def overlap(a, b):
     """Same day, and each one starts before the other ends."""
-    return (get_day(a) == get_day(b)
-            and get_start(a) < get_end(b)
-            and get_start(b) < get_end(a))
+    return (a["day"] == b["day"]
+            and a["start"] < get_end(b)
+            and b["start"] < get_end(a))
 
 
-def fits_inside(session, times):
+def fits_inside(move, times):
     """The WHOLE session, not just its start, is inside one available period."""
-    for day, start, end in times:
-        if (get_day(session) == day
-                and start <= get_start(session)
-                and get_end(session) <= end):
+    for period in times:
+        if (move["day"] == period["day"]
+                and time_to_slot(period["start"]) <= move["start"]
+                and get_end(move) <= time_to_slot(period["end"])):
             return True
     return False
 
 
 # ---------- Timetable checks: True = allowed, False = broken ----------
 
-def working_hours_ok(session, placed, data):
+def working_hours_ok(move, placed, data):
     """Sunday to Thursday, inside 8:30-5:30, starting on a slot (8:30, 9:30...)."""
-    on_slot = (get_start(session) - DAY_START) % 1 == 0
-    return (get_day(session) in WORK_DAYS
-            and get_start(session) >= DAY_START
-            and get_end(session) <= DAY_END
-            and on_slot)
+    return (move["day"] in DAYS
+            and move["start"] in range(SLOTS_PER_DAY)
+            and get_end(move) <= SLOTS_PER_DAY)
 
 
-def duration_ok(session, placed, data):
-    return get_duration(session) in ALLOWED_DURATIONS
+def hours_ok(move, placed, data):
+    return move["session"]["hours"] in ALLOWED_HOURS
 
 
 # ---------- The six constraints: True = allowed, False = broken ----------
 
-def students_ok(session, placed, data):
+def students_ok(move, placed, data):
     for other in placed:
-        if overlap(session, other) and share_students(session, other):
+        if overlap(move, other) and share_students(move["session"], other["session"]):
             return False
     return True
 
 
-def instructor_ok(session, placed, data):
+def teacher_ok(move, placed, data):
+    """No teacher of this session is teaching another session at the same time."""
     for other in placed:
-        if overlap(session, other) and get_instructor(session) == get_instructor(other):
+        if overlap(move, other):
+            for name in move["session"]["teachers"]:
+                if name in other["session"]["teachers"]:
+                    return False
+    return True
+
+
+def room_ok(move, placed, data):
+    for other in placed:
+        if overlap(move, other) and move["room"]["name"] == other["room"]["name"]:
             return False
     return True
 
 
-def room_ok(session, placed, data):
-    for other in placed:
-        if overlap(session, other) and get_room(session) == get_room(other):
+def room_type_ok(move, placed, data):
+    return move["session"]["type"] == move["room"]["type"]
+
+
+def teacher_available(move, placed, data):
+    """If a session has two teachers, BOTH must be available."""
+    for name in move["session"]["teachers"]:
+        if not fits_inside(move, teacher_times(name, data)):
             return False
     return True
 
 
-def room_type_ok(session, placed, data):
-    return session["kind"] == room_type(session, data)
-
-
-def instructor_available(session, placed, data):
-    return fits_inside(session, instructor_times(session, data))
-
-
-def room_available(session, placed, data):
+def room_available(move, placed, data):
     """Times the room is closed or used by years outside our schedule.
     Clashes with sessions inside our schedule are handled by room_ok."""
-    return fits_inside(session, room_times(session, data))
+    return fits_inside(move, move["room"]["availability"])
 
 
-# ---------- What Asmaa's search calls ----------
+# ---------- What the search calls ----------
 
 CONSTRAINTS = [
     ("working hours", working_hours_ok),
-    ("session length", duration_ok),
+    ("session length", hours_ok),
     ("student conflict", students_ok),
-    ("instructor conflict", instructor_ok),
+    ("teacher conflict", teacher_ok),
     ("room conflict", room_ok),
     ("room type", room_type_ok),
-    ("instructor availability", instructor_available),
+    ("teacher availability", teacher_available),
     ("room availability", room_available),
 ]
 
 
-def broken_constraint(session, placed, data):
-    """Name of the first broken constraint, or None if the session is allowed."""
+def broken_constraint(move, placed, data):
+    """Name of the first broken constraint, or None if the move is allowed."""
     for name, check in CONSTRAINTS:
-        if not check(session, placed, data):
+        if not check(move, placed, data):
             return name
     return None
 
 
-def is_allowed(session, placed, data):
-    return broken_constraint(session, placed, data) is None
+def make_is_allowed(data):
+    """Build the is_allowed(state, move) function that possible_moves expects."""
+    def is_allowed(state, move):
+        return broken_constraint(move, state["scheduled"], data) is None
+    return is_allowed
 
 
 def check_schedule(schedule, data):
-    """Check a finished schedule. Returns a list of (session, broken constraint)."""
+    """Check a finished schedule. Returns a list of (move, broken constraint)."""
     problems = []
-    for i, session in enumerate(schedule):
+    for i, move in enumerate(schedule):
         others = schedule[:i] + schedule[i + 1:]
-        name = broken_constraint(session, others, data)
+        name = broken_constraint(move, others, data)
         if name is not None:
-            problems.append((session, name))
+            problems.append((move, name))
     return problems
